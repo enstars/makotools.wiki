@@ -17,10 +17,7 @@
 In a Unix terminal (MacOS, LinuxOS, etc.), run `export NODE_ENV=development` . <br />
 In Windows Command Prompt or PowerShell, run `set NODE_ENV=development`.
 1. To verify this updated `NODE_ENV`, run `echo $NODE_ENV` (Unix), or `set NODE_ENV` (Windows CMD/PowerShell). Either `development` (Unix) or `NODE_ENV=development` (Windows CMD) should be returned.
-1. Create an `.env.local` file at the top level of the repo. Add a field for the Firebase private key, so that the file looks like this:
-  ```
-  FIREBASE_PRIVATE_KEY=
-  ```
+1. Create an `.env.local` file at the top level of the repo. Add a field for the Firebase private key by pasting in: `FIREBASE_PRIVATE_KEY=`
 1. Ask another dev for the private key, and paste it after the `=`.
 1. Run `yarn run dev`. If any errors occur, please submit an issue.
 
