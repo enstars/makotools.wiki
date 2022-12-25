@@ -30,7 +30,7 @@ Starred (🌟) technologies are used prominently throughout the project!
 [Satori](https://github.com/vercel/satori/) - (enstars/makotools-link-preview) On-request link preview image renderer [Formerly Puppeteer]
 
 ## Libraries
-🌟[next-firebase-auth](https://github.com/gladly-team/next-firebase-auth) - Firebase Auth integration into Mext.js server-side stuff
+🌟[next-firebase-auth (v 1.0.0-canary.11)](https://github.com/gladly-team/next-firebase-auth) - Firebase Auth integration into Mext.js server-side stuff
 
 [fuzzysort](https://github.com/farzher/fuzzysort) - Client-side search
 
