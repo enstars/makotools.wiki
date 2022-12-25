@@ -5,7 +5,7 @@
 ## How to Set Up Locally
 1. Install node.js and NPM. Follow the instructions [here](https://docs.npmjs.com/cli/v8/configuring-npm/install) depending on your operating system.
 2. Install yarn. In the terminal, run `npm install --global yarn`.
-3. Run `npm install` to install the required packages to your repository.
+3. Run `yarn init` to install the required packages to your repository.
 4. These next few steps will vary depending on how you want to run the project. Running in **development** mode will allow you to update the project as you update the code. Meanwhile, running in **production** mode will create a build by validating the code of the project and run that build.
 
 ### Running in Production mode
@@ -27,6 +27,6 @@ The repository is currently organized by file type.
 - Image files (.png, .svg, etc) are located in `/assets`
 - JSON files and other data files are located in `/data`
 - Stylesheets (.css, .scss) are located in `/styles`
-Due to Next.js formatting requirements, .jsx files are organized based on whether they contain components or webpages. Components are located in `/components` and webpages are located in `/pages`.
+Due to Next.js formatting requirements, .jsx files are organized based on whether they contain components or webpages. - Components are located in `/components` and webpages are located in `/pages`.
 
 If new volunteers have any questions, message us on Discord! This README will be updated as development continues.
