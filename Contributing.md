@@ -43,7 +43,7 @@ Binary assets and SVGs.
 Static data JSON files.
 
 ### [locales/en](https://github.com/enstars/makotools/tree/development/locales/en)
-Development version of the locale strings. See more on [[i18n]].
+Development version of the locale strings. See more on [[Internationalization]].
 
 ### [public](https://github.com/enstars/makotools/tree/development/public)
 Next.js' public directory for hosting files.
