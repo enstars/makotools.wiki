@@ -27,6 +27,8 @@ The repository is currently organized by file type.
 - Image files (.png, .svg, etc) are located in `/assets`
 - JSON files and other data files are located in `/data`
 - Stylesheets (.css, .scss) are located in `/styles`
-Due to Next.js formatting requirements, .jsx files are organized based on whether they contain components or webpages. - Components are located in `/components` and webpages are located in `/pages`.
+Due to Next.js formatting requirements, .jsx files are organized based on whether they contain components or webpages. 
+- Components are located in `/components` 
+- Pages are located in `/pages`.
 
 If new volunteers have any questions, message us on Discord! This README will be updated as development continues.
