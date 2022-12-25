@@ -5,3 +5,5 @@
 Thanks for your interest in developing MakoTools! We have a few guidelines in place for contributing in general:
 - You MUST follow our [Community Guidelines](https://stars.ensemble.moe/about/guidelines)!
 - Unless you have any specific circumstance where you can't join the server, every contributor MUST be a member of our Discord server. This is so we can effectively exchange ideas and talk! You can join the server [here](https://discord.gg/TVVuahrD8d).
+
+For more information related to the repository, see [[Contributing]].
